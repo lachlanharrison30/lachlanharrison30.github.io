@@ -88,7 +88,6 @@ iframe {
   border: 2px solid black;
   border-radius: 8px;
   padding: 10px;
-  transition: transform 0.2s;
 }
 
 .biking {
@@ -97,7 +96,6 @@ iframe {
   border: 2px solid black;
   border-radius: 8px;
   padding: 10px;
-  transition: transform 0.2s;
 }
 
 .traveling {
@@ -106,14 +104,9 @@ iframe {
   border: 2px solid black;
   border-radius: 8px;
   padding: 10px;
-  transition: transform 0.2s;
 }
 
-.soccer:hover,
-.biking:hover,
-.traveling:hover {
-  transform: translateY(-6px);
-}
+
 
 .biking img {
   object-position: center 90%;
@@ -130,40 +123,4 @@ iframe {
   object-fit: cover;
   border: 2px solid black;
   border-radius: 6px;
-}
-
-.credit {
-  font-size: 11px;
-  color: rgb(0, 30, 100);
-  margin: 6px 0 0;
-}
-
-.credit a {
-  color: rgb(0, 30, 100);
-}
-
-.footer {
-  color: rgb(0, 30, 100);
-  font-size: 14px;
-  margin-top: 30px;
-}
-
-@media (max-width: 500px) {
-  h1 {
-    font-size: 32px;
-  }
-
-  .passions {
-    flex-direction: column;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  h1 {
-    animation: none;
-  }
-
-  html {
-    scroll-behavior: auto;
-  }
 }
